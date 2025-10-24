@@ -1,0 +1,85 @@
+body{
+    height: 100%;
+    margin: 0;
+}
+.corpo{
+    background-image: url("../img/nova-quest38253.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;  
+}
+*{
+    margin: 0 ;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.menu__principal{
+    padding: 0.1px 0;
+}
+.menu{
+    padding: 2%;
+    background-color: gray;
+    position: absolute;
+    width: 50%;
+}
+.menu a{
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    margin-right: 15px;
+}
+a:hover{
+    color: dodgerblue;
+}
+.Logo{
+    float: right;
+    font-size: 20px;
+}
+.texto{
+    margin-top: 20em;
+    padding-top: 5%;
+    padding-right: 25px;
+    padding-bottom: 5%;
+    padding-left: 25px;
+    color: white;
+    font-size: 25px;
+    background-color: gray;
+}
+
+@media screen and (max-width: 375px) {
+    .menu{
+        position: absolute;
+        padding-top: 5%;
+        padding-left: 7.5%;
+        width: 100%;
+        background-color: gray;
+        font-size: 12px;
+    }
+}
+
+body {
+    background-image: url(../img/backgroundImg.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center center;
+}
+
+.credit {
+    background: rgba(0, 0, 0, 0.75);
+    font-size: 1.3em;
+    color: whitesmoke;
+    padding: 1em;
+    border-radius: 0.5em;
+}
+
+.credit a {
+    color: turquoise;
+    transition: 1s;
+}
+
+.credit a:hover {
+    color: white;
+    text-shadow: 0 0 8px white;
+}
